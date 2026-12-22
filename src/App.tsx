@@ -243,7 +243,7 @@ export function App() {
             <span className="section-eyebrow">
               <BrainCircuit size={15} /> Technical Stack &amp; Core Strengths
             </span>
-            <h2>Skills &amp; Neural Matrix</h2>
+            <h2>Skills</h2>
             <p>
               Core competencies across Python, Generative AI, LLMs, RAG, Deep Learning, and modern
               engineering workflows.
@@ -309,7 +309,7 @@ export function App() {
             <span className="section-eyebrow">
               <Cpu size={15} /> Featured Engineering &amp; AI Builds
             </span>
-            <h2>3D Project Showcase</h2>
+            <h2>Projects</h2>
             <p>
               Real-world AI, Deep Learning, Generative Adversarial Networks, and embedded hardware
               systems built from concept to working solution.
